@@ -1,0 +1,16 @@
+text,polarity,sentiment
+I love this product! Best purchase ever.,0.8125,positive
+"Terrible experience, very disappointed.",-0.9875,negative
+"It is what it is, average quality.",-0.15,negative
+Amazing service and fast delivery!,0.42500000000000004,positive
+Not worth the money at all.,-0.15,negative
+"Pretty good, would recommend to friends.",0.475,positive
+Waste of time and effort.,-0.2,negative
+"Outstanding quality, extremely happy!",0.75,positive
+"Okay product, nothing special.",0.4285714285714286,positive
+Absolutely horrible customer service.,-1.0,
+Great value for money!,1.0,positive
+Disappointing and broken on arrival.,-0.5,negative
+"Just average, nothing remarkable.",0.3,positive
+Love the design and functionality!,0.625,positive
+"Complete disaster, return requested.",0.1,positive
